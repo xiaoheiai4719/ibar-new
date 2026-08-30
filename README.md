@@ -93,6 +93,27 @@ ibar_new 根据功能申请以下权限：
 
 欢迎提交 Issue 和 Pull Request。开始前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。产品网站也提供“扫码提需求”入口。
 
+## 支持与反馈
+
+<table>
+  <tr>
+    <td align="center"><strong>好用，请我喝杯可乐</strong></td>
+    <td align="center"><strong>遇到问题或有新需求</strong></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="website/assets/support/wechat-tip.jpg" width="280" alt="微信支付收款码，金额 3 元">
+    </td>
+    <td align="center">
+      <img src="website/assets/support/feature-request.jpg" width="280" alt="问题与需求反馈微信二维码">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">微信支付 · ¥3</td>
+    <td align="center">微信扫码添加好友 · 请备注 ibar_new</td>
+  </tr>
+</table>
+
 ## 声明
 
 本项目是独立的开源实现，不隶属于 iBar 或 Better365，也未包含其源代码和商业素材。`docs/PRD.md` 仅记录公开可观察的产品行为，用于研究与实现。
