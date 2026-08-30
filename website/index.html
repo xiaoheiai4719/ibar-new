@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0c0d10" />
+    <title>ibar_new — 让菜单栏重新清爽</title>
+    <meta name="description" content="ibar_new 是一款原生 macOS 菜单栏整理工具，支持隐藏、聚合展示、图标分类和布局调整。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ibar_new — 让菜单栏重新清爽" />
+    <meta property="og:description" content="隐藏不常用图标，把需要的集中起来。原生 macOS 菜单栏整理工具。" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ibar_new — 让菜单栏重新清爽" />
+    <meta name="twitter:description" content="隐藏不常用图标，把需要的集中起来。原生 macOS 菜单栏整理工具。" />
+    <link rel="icon" href="assets/app-icon.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <img src="assets/app-icon.png" alt="" width="34" height="34" />
+        <span>ibar_new</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#features">功能</a>
+        <a href="#privacy">权限</a>
+        <a class="nav-support" href="#support">支持与反馈</a>
+        <a class="nav-download" href="#download">免费下载</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> 原生 macOS 菜单栏工具</p>
+          <h1>菜单栏很忙，<br /><em>让它安静一点。</em></h1>
+          <p class="hero-lead">隐藏不常用图标，把需要的集中起来。没有复杂工作流，只有更干净、更专注的菜单栏。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#download">下载 0.1.7</a>
+            <a class="button button-quiet" href="#features">看看怎么用 <span>↓</span></a>
+          </div>
+          <p class="compatibility">适用于 macOS 13 及以上 · Apple Silicon</p>
+        </div>
+
+        <div class="hero-visual" aria-label="ibar_new 聚合栏效果示意">
+          <div class="desktop-card">
+            <div class="wallpaper-glow"></div>
+            <div class="mac-menu">
+              <div class="menu-spacer"></div>
+              <div class="menu-token faint">◐</div>
+              <div class="menu-token">⌁</div>
+              <div class="menu-token text-token">CN</div>
+              <div class="menu-token">⌁</div>
+              <div class="menu-time">23:14</div>
+            </div>
+            <div class="aggregate-bar">
+              <img src="assets/app-icon.png" alt="ibar_new" />
+              <span class="bar-divider"></span>
+              <span class="app-dot violet">⌘</span>
+              <span class="app-dot cyan">A</span>
+              <span class="app-dot green">●</span>
+              <span class="app-dot amber">◒</span>
+              <span class="app-dot blue">✦</span>
+              <span class="app-dot rose">◉</span>
+            </div>
+            <div class="visual-caption">
+              <strong>点击一下，隐藏图标整齐出现。</strong>
+              <span>再点一次，菜单栏恢复清爽。</span>
+            </div>
+          </div>
+          <div class="floating-note note-one">始终显示</div>
+          <div class="floating-note note-two">隐藏</div>
+          <div class="floating-note note-three">始终隐藏</div>
+        </div>
+      </section>
+
+      <section class="proof-strip" aria-label="产品特点">
+        <div><strong>原生</strong><span>Swift 构建</span></div>
+        <div><strong>3 种</strong><span>图标分类</span></div>
+        <div><strong>0.75s</strong><span>聚合栏刷新</span></div>
+        <div><strong>29/29</strong><span>自动测试通过</span></div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="section-heading">
+          <p class="kicker">核心功能</p>
+          <h2>少一点打扰，<br />多一点秩序。</h2>
+          <p>ibar_new 把菜单栏分成三个区域。常用的留在眼前，需要时再看的收起来，几乎不用改变原来的使用习惯。</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card feature-wide">
+            <div class="card-copy">
+              <span class="feature-index">01</span>
+              <h3>点击展开，松手即净</h3>
+              <p>点一下入口，隐藏图标立即出现；再点一次，或者点击外部，菜单栏就恢复清爽。</p>
+            </div>
+            <div class="mini-menubar" aria-hidden="true">
+              <span class="mini-brand"><img src="assets/app-icon.png" alt="" /></span>
+              <span class="mini-divider"></span>
+              <span class="mini-icon mint">W</span><span class="mini-icon purple">A</span><span class="mini-icon orange">●</span><span class="mini-icon sky">✦</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-index">02</span>
+            <h3>三段式布局</h3>
+            <p>始终显示、隐藏、始终隐藏。图标去哪里，由你决定。</p>
+            <div class="section-demo" aria-hidden="true">
+              <span class="section-pill low">始终隐藏</span>
+              <span class="chevron">«</span>
+              <span class="section-pill medium">隐藏</span>
+              <span class="chevron">‹</span>
+              <span class="section-pill high">始终显示</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-index">03</span>
+            <h3>多种唤出方式</h3>
+            <p>菜单栏入口、全局快捷键、空白处点击或鼠标悬停，选择最顺手的一种。</p>
+            <div class="shortcut-demo" aria-label="默认快捷键">
+              <kbd>⌥</kbd><span>+</span><kbd>⌘</kbd><span>+</span><kbd>B</kbd>
+            </div>
+          </article>
+
+          <article class="feature-card feature-wide layout-card">
+            <div class="settings-mock" aria-hidden="true">
+              <div class="mock-toolbar"><i></i><i></i><i></i><span>ibar_new 偏好设置</span></div>
+              <div class="mock-tabs"><b>通用</b><b class="active">菜单栏布局</b><b>权限</b></div>
+              <div class="mock-row"><span class="mock-app green">●</span><span>微信<small>微信</small></span><em>隐藏</em></div>
+              <div class="mock-row"><span class="mock-app violet">A</span><span>Alfred<small>Alfred</small></span><em>始终显示</em></div>
+              <div class="mock-row"><span class="mock-app blue">✦</span><span>ChatGPT<small>ChatGPT</small></span><em>始终隐藏</em></div>
+            </div>
+            <div class="card-copy">
+              <span class="feature-index">04</span>
+              <h3>一眼看懂的布局管理</h3>
+              <p>在设置里直接切换分类，或按住 Command 在菜单栏拖动。刷新会读取真实位置，不会让状态莫名跳变。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section aggregate-section">
+        <div class="aggregate-copy">
+          <p class="kicker">聚合模式</p>
+          <h2>图标可以隐藏，<br />状态不必消失。</h2>
+          <p>独立悬浮显示条集中呈现隐藏图标，并持续刷新它们的状态。最左侧固定保留 ibar_new 自身入口，随时回到设置。</p>
+          <ul>
+            <li>横向排列真实菜单栏图标</li>
+            <li>内容过多时可滚动浏览</li>
+            <li>再次点击或点击外部自动关闭</li>
+          </ul>
+        </div>
+        <div class="aggregate-stage" aria-hidden="true">
+          <div class="stage-menu"><span></span><i>◐</i><i>⌁</i><i>23:14</i></div>
+          <div class="stage-popover">
+            <img src="assets/app-icon.png" alt="" />
+            <b></b><i class="violet">⌘</i><i class="cyan">A</i><i class="green">●</i><i class="amber">◒</i><i class="blue">✦</i>
+          </div>
+          <div class="cursor-ring"></div>
+        </div>
+      </section>
+
+      <section class="section privacy-section" id="privacy">
+        <div class="section-heading privacy-heading">
+          <p class="kicker">权限说明</p>
+          <h2>只申请完成工作<br />真正需要的权限。</h2>
+          <p>macOS 对菜单栏管理有严格限制。ibar_new 会清楚说明每项权限的用途，你可以随时在系统设置中关闭。</p>
+        </div>
+        <div class="permission-list">
+          <article><span>01</span><div><h3>辅助功能</h3><p>用于移动、显示、隐藏和触发其他应用的菜单栏图标。</p></div><b>核心功能</b></article>
+          <article><span>02</span><div><h3>屏幕录制</h3><p>仅用于识别菜单栏图标和名称，不读取菜单栏以外的内容。</p></div><b>图标识别</b></article>
+          <article><span>03</span><div><h3>用户配置</h3><p>仅在调整菜单栏图标间距时写入当前用户的系统配置。</p></div><b>按需使用</b></article>
+        </div>
+      </section>
+
+      <section class="section download-section" id="download">
+        <div class="download-icon"><img src="assets/app-icon.png" alt="ibar_new 应用图标" /></div>
+        <p class="kicker">当前版本 0.1.7 (8)</p>
+        <h2>把菜单栏，交还给重要的事。</h2>
+        <p>适用于 macOS 13 及以上，Apple Silicon 芯片。</p>
+        <div class="download-actions">
+          <a class="button button-primary" href="downloads/ibar_new-0.1.7-macos-arm64.dmg" download>下载 DMG <span>2.2 MB</span></a>
+          <a class="button button-quiet" href="downloads/ibar_new-0.1.7-macos-arm64.zip" download>下载 ZIP <span>1.9 MB</span></a>
+        </div>
+        <small>首次启动后，请根据引导授予辅助功能与屏幕录制权限。</small>
+      </section>
+
+      <section class="section support-section" id="support">
+        <div class="support-heading">
+          <p class="kicker">支持与反馈</p>
+          <h2>一起让它<br />变得更好。</h2>
+          <p>好用就请我喝杯可乐；遇到问题或有新想法，扫码告诉我。</p>
+        </div>
+        <div class="support-actions">
+          <article class="support-action coke-action">
+            <span class="support-symbol">♥</span>
+            <div><small>支持开发</small><h3>好用，请我喝杯可乐</h3><p>微信扫码，¥3 一杯快乐水。</p></div>
+            <button class="button button-coke" type="button" data-open-dialog="tip-dialog">打开收款码</button>
+          </article>
+          <article class="support-action request-action">
+            <span class="support-symbol">✦</span>
+            <div><small>需求反馈</small><h3>有想法，扫码提需求</h3><p>添加微信时请备注“ibar_new”。</p></div>
+            <button class="button button-request" type="button" data-open-dialog="request-dialog">打开联系码</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section faq-section">
+        <div class="section-heading compact"><p class="kicker">常见问题</p><h2>开始之前</h2></div>
+        <div class="faq-list">
+          <details><summary>为什么部分系统图标不能移动？<span>＋</span></summary><p>日期、时钟、控制中心等系统项目由 macOS 保护，第三方应用无法可靠移动。ibar_new 会将这些项目标记为锁定。</p></details>
+          <details><summary>它会和其他菜单栏整理工具冲突吗？<span>＋</span></summary><p>会。iBar、Ice、Hidden Bar 或 Bartender 同时运行时都可能改变分隔符位置。使用前建议退出其他同类工具。</p></details>
+          <details><summary>调整图标间距后为什么没有立即生效？<span>＋</span></summary><p>间距属于 macOS 系统级配置，部分系统版本需要重新登录或重启电脑后才会完全生效。</p></details>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#top"><img src="assets/app-icon.png" alt="" width="30" height="30" /><span>ibar_new</span></a>
+      <p>让菜单栏重新清爽。</p>
+      <a href="#top">返回顶部 ↑</a>
+    </footer>
+    <dialog class="support-dialog" id="tip-dialog" aria-labelledby="tip-title">
+      <button class="dialog-close" type="button" aria-label="关闭打赏窗口" data-close-dialog>×</button>
+      <p class="kicker">支持开发</p>
+      <h2 id="tip-title">好用，请我喝杯可乐</h2>
+      <p>打开微信扫一扫，支持 ibar_new 的持续更新。</p>
+      <figure class="qr-card"><img src="assets/support/wechat-tip.jpg" alt="微信支付收款码，金额 3 元" /><figcaption>微信支付 · ¥3</figcaption></figure>
+    </dialog>
+    <dialog class="support-dialog" id="request-dialog" aria-labelledby="request-title">
+      <button class="dialog-close" type="button" aria-label="关闭需求反馈窗口" data-close-dialog>×</button>
+      <p class="kicker">需求反馈</p>
+      <h2 id="request-title">扫码提需求</h2>
+      <p>使用微信扫码添加好友，请备注“ibar_new”，方便快速识别。</p>
+      <figure class="qr-card"><img src="assets/support/feature-request.jpg" alt="需求反馈微信二维码" /><figcaption>微信扫码 · 备注 ibar_new</figcaption></figure>
+    </dialog>
+    <script src="script.js"></script>
+  </body>
+</html>

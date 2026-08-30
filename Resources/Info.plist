@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>zh_CN</string>
+    <key>CFBundleExecutable</key>
+    <string>ibar_new</string>
+    <key>CFBundleIdentifier</key>
+    <string>dev.codex.ibar-new</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+    <key>CFBundleName</key>
+    <string>ibar_new</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+	<string>0.1.7</string>
+    <key>CFBundleVersion</key>
+	<string>8</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>用于识别和管理菜单栏项目。</string>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>用于读取菜单栏图标和名称，不采集菜单栏以外内容。</string>
+</dict>
+</plist>

@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+Dist/
+website/dist/
+website/downloads/
+website/.openai/hosting.json
+*.dmg
+*.zip
+*.xcuserstate
+xcuserdata/
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
